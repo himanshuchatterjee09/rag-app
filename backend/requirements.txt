@@ -1,0 +1,17 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Anthropic SDK
+anthropic==0.44.0
+
+# Azure AI Search
+azure-search-documents==11.6.0b8
+azure-core==1.32.0
+
+# Azure OpenAI (for embeddings)
+openai==1.57.4
+
+# Utilities
+python-dotenv==1.0.1

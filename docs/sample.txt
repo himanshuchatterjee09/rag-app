@@ -1,0 +1,46 @@
+Sample RAG Test Document
+
+This is a sample text file created to test a retrieval-augmented generation application.
+It includes multiple short sections so you can verify ingestion, chunking, embedding,
+indexing, and retrieval behavior.
+
+Section 1: Company Overview
+Contoso Retail is a fictional company that sells consumer electronics, office supplies,
+and home accessories through both online and physical stores. The company operates in
+the United Kingdom, Germany, and India. Its headquarters is located in London.
+
+Section 2: Product Information
+The flagship products for 2026 include the Contoso SmartSpeaker Mini, the Contoso OfficeHub,
+and the Contoso AirLight Desk Lamp. The SmartSpeaker Mini supports voice commands, Bluetooth
+audio streaming, and multi-room pairing. The OfficeHub is designed for hybrid work and includes
+a 4K camera, speakerphone, and whiteboard integration.
+
+Section 3: Support Policy
+Standard support is available Monday through Friday from 9:00 AM to 6:00 PM local time.
+Premium support customers receive 24/7 service and a guaranteed first response time of
+under 30 minutes. Warranty claims must include a proof of purchase and product serial number.
+
+Section 4: Internal FAQ
+Q: Where is the company headquarters?
+A: The headquarters is in London.
+
+Q: Which product includes a 4K camera?
+A: The Contoso OfficeHub includes a 4K camera.
+
+Q: What is the premium support response time?
+A: Premium support guarantees a first response in under 30 minutes.
+
+Section 5: Keywords for Search Testing
+embedding model
+vector search
+semantic ranking
+hybrid retrieval
+knowledge base
+chunk overlap
+metadata filtering
+RAG pipeline
+Azure AI Search
+Azure OpenAI
+Anthropic Claude
+
+End of document.
